@@ -1,0 +1,33 @@
+schema_version: 1
+review:
+  category: tower
+  quality: bad
+  tags: [tower, calsource, map]
+  warnings: 
+  comments: 
+    - 'TES signal affected by the bath temperature oscillations'
+summary:
+  start: '2026-11-28T20:02:10'
+  end: '2026-11-28T21:52:16'
+  duration_s: 6605.8853504657745
+  az_min: -20.26
+  az_max: 39.97
+  el_min: 29.805000000000003
+  el_max: 70.025
+figures:
+  - 'interactive_timeline_2026-11-28_20.02.12__calsource_map_tower_emission_map_velocity3.png' 
+pointing:
+  status: BAD
+  items: ['Elevation very noisy']
+300mK: 
+  status: OK
+  items: ['Mean: 0.316 K', 'Peak to peak variation: 2.0 mK']
+1K:
+  status: OK
+  items: ['Mean: 1.092', 'Peak to peak variation: 1.1 mK']
+hwp:
+  status: OK
+  items: ['Fixed in position 1']
+dome:
+  status: Open
+  items: []
