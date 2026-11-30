@@ -1,0 +1,33 @@
+schema_version: 1
+review:
+  category: tower
+  quality: bad
+  tags: [skydip, tower, calsource, map]
+  warnings: 
+    - Signal affected by temperature drifts
+  comments:
+summary:
+  start: '2026-11-29T02:01:49'
+  end: '2026-11-29T07:07:41'
+  duration_s: 18351.877419233322
+  az_min: -20.04
+  az_max: 40.629999999999995
+  el_min: 29.715000000000003
+  el_max: 70.285
+figures:
+  - 'interactive_timeline_2026-11-29_02.01.51__SkyDip.png'
+pointing:
+  status: BAD
+  items: ['Unexpected azimuth oscillations']
+300mK:
+  status: OK
+  items: ['Mean: 0.314 K', 'Peak to peak variation: 3 mK']
+1K:
+  status: OK
+  items: ['Drifting from 1.176 K to 1.071 K']
+hwp:
+  status: OK
+  items: ['Fixed in position 1']
+dome:
+  status: Open
+  items: []

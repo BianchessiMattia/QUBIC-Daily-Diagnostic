@@ -1,0 +1,32 @@
+schema_version: 1
+review:
+  category: tower
+  quality: partial
+  tags: [tower, calsource, map]
+  warnings:
+  comments:
+summary:
+  start: '2026-11-29T22:00:06'
+  end: '2026-11-29T23:28:36'
+  duration_s: 5309.834394931793
+  az_min: -20.14
+  az_max: 179.96
+  el_min: 29.775000000000002
+  el_max: 69.94500000000001
+figures:
+  - 'interactive_timeline_2026-11-29_22.00.08__calsource_map_tower_emission_map_velocity4.png'
+pointing:
+  status: BAD
+  items: ['Elevation very noisy']
+300mK:
+  status: OK
+  items: ['Mean: 0.3147 K', 'Peak to peak variation: 0.8 mK']
+1K:
+  status: OK
+  items: ['Mean: 1.092 K', 'Peak to peak variation: 4 mK']
+hwp:
+  status: OK
+  items: ['Fixed in position 1']
+dome:
+  status: Open
+  items: []
