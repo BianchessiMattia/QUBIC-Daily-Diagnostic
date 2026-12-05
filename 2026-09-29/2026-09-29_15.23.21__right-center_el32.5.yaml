@@ -1,0 +1,41 @@
+schema_version: 1
+review:
+  generated_by: auto-cc
+  category:
+  quality:
+  tags: []
+  warnings:
+  comments:
+summary:
+  start: '2026-09-29T15:23:20'
+  end: '2026-09-29T16:24:42'
+  duration_s: 3681.9601304531097
+  az_min: 123.99
+  az_max: 174.01
+  el_min: 32.485
+  el_max: 39.455
+figures:
+- static_timeline_2026-09-29_15.23.21__right-center_el32.5_auto_publication.png
+pointing:
+  status:
+  items: []
+300mK:
+  status:
+  items:
+  - 'Mean: 0.3170 K'
+  - 'Min: 0.3167 K'
+  - 'Max: 0.3178 K'
+  - 'Peak-to-peak: 1.0 mK'
+1K:
+  status:
+  items:
+  - 'Mean: 1.0821 K'
+  - 'Min: 1.0778 K'
+  - 'Max: 1.1465 K'
+  - 'Peak-to-peak: 68.7 mK'
+hwp:
+  status:
+  items: []
+dome:
+  status: Dome open (both doors below 25 deg)
+  items: []
