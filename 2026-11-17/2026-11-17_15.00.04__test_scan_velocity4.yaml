@@ -1,0 +1,41 @@
+schema_version: 1
+review:
+  generated_by: auto-cc
+  category:
+  quality:
+  tags: []
+  warnings:
+  comments:
+summary:
+  start: '2026-11-17T15:00:02'
+  end: '2026-11-17T15:04:35'
+  duration_s: 272.50289702415466
+  az_min: 154.96
+  az_max: 205.04
+  el_min: 49.965
+  el_max: 50.115
+figures:
+- static_timeline_2026-11-17_15.00.04__test_scan_velocity4_auto_publication.png
+pointing:
+  status:
+  items: []
+300mK:
+  status:
+  items:
+  - 'Mean: 0.3342 K'
+  - 'Min: 0.3318 K'
+  - 'Max: 0.3363 K'
+  - 'Peak-to-peak: 4.5 mK'
+1K:
+  status: 1K stage above 1.2 K (max 1.7983 K)
+  items:
+  - 'Mean: 1.7487 K'
+  - 'Min: 1.7129 K'
+  - 'Max: 1.7983 K'
+  - 'Peak-to-peak: 85.4 mK'
+hwp:
+  status:
+  items: []
+dome:
+  status: Open
+  items: []

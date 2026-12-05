@@ -1,0 +1,41 @@
+schema_version: 1
+review:
+  generated_by: auto-cc
+  category:
+  quality:
+  tags: []
+  warnings:
+  comments:
+summary:
+  start: '2026-11-27T13:30:25'
+  end: '2026-11-27T14:30:54'
+  duration_s: 3629.541074514389
+  az_min: 131.54000000000002
+  az_max: 181.62
+  el_min: 45.425000000000004
+  el_max: 45.785000000000004
+figures:
+- static_timeline_2026-11-27_13.30.26__right-center_el45.4_auto_publication.png
+pointing:
+  status:
+  items: []
+300mK:
+  status:
+  items:
+  - 'Mean: 0.3140 K'
+  - 'Min: 0.3137 K'
+  - 'Max: 0.3145 K'
+  - 'Peak-to-peak: 0.8 mK'
+1K:
+  status:
+  items:
+  - 'Mean: 1.0776 K'
+  - 'Min: 1.0772 K'
+  - 'Max: 1.0783 K'
+  - 'Peak-to-peak: 1.1 mK'
+hwp:
+  status:
+  items: []
+dome:
+  status: Closed
+  items: []
