@@ -1,0 +1,41 @@
+schema_version: 1
+review:
+  generated_by: auto-cc
+  category:
+  quality:
+  tags: []
+  warnings:
+  comments:
+summary:
+  start: '2026-08-03T12:30:55'
+  end: '2026-08-03T12:42:27'
+  duration_s: 692.0638554096222
+  az_min: 30.0
+  az_max: 30.0
+  el_min: 40.035000000000004
+  el_max: 40.035000000000004
+figures:
+- static_timeline_2026-08-03_12.30.56__carbon_fibre_dome_closed_Vbias_2.0_FLL_I_130_auto_publication.png
+pointing:
+  status:
+  items: []
+300mK:
+  status: 300 mK stage above 0.34 K (max 0.4670 K)
+  items:
+  - 'Mean: 0.3461 K'
+  - 'Min: 0.3126 K'
+  - 'Max: 0.4670 K'
+  - 'Peak-to-peak: 154.4 mK'
+1K:
+  status:
+  items:
+  - 'Mean: 1.0739 K'
+  - 'Min: 1.0659 K'
+  - 'Max: 1.0814 K'
+  - 'Peak-to-peak: 15.6 mK'
+hwp:
+  status:
+  items: []
+dome:
+  status: Closed
+  items: []

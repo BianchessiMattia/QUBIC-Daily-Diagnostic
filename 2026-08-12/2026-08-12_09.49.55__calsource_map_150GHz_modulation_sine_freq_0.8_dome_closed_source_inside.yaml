@@ -1,0 +1,41 @@
+schema_version: 1
+review:
+  generated_by: auto-cc
+  category:
+  quality:
+  tags: []
+  warnings:
+  comments:
+summary:
+  start: '2026-08-12T09:49:52'
+  end: '2026-08-12T11:17:27'
+  duration_s: 5255.08736371994
+  az_min: -20.01
+  az_max: 40.010000000000005
+  el_min: 29.845000000000002
+  el_max: 70.045
+figures:
+- static_timeline_2026-08-12_09.49.55__calsource_map_150GHz_modulation_sine_freq_0.8_dome_closed_source_inside_auto_publication.png
+pointing:
+  status:
+  items: []
+300mK:
+  status:
+  items:
+  - 'Mean: 0.3136 K'
+  - 'Min: 0.3133 K'
+  - 'Max: 0.3139 K'
+  - 'Peak-to-peak: 0.6 mK'
+1K:
+  status: 1K stage above 1.2 K (max 67430.0000 K)
+  items:
+  - 'Mean: 38.9258 K'
+  - 'Min: 1.0706 K'
+  - 'Max: 67430.0000 K'
+  - 'Peak-to-peak: 67428929.4 mK'
+hwp:
+  status:
+  items: []
+dome:
+  status: Closed
+  items: []

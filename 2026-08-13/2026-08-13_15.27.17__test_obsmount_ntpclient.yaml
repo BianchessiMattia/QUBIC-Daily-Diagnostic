@@ -1,0 +1,41 @@
+schema_version: 1
+review:
+  generated_by: auto-cc
+  category:
+  quality:
+  tags: []
+  warnings:
+  comments:
+summary:
+  start: '2026-08-13T15:27:16'
+  end: '2026-08-13T15:28:38'
+  duration_s: 82.23566889762878
+  az_min: 225.0
+  az_max: 225.0
+  el_min: 45.015
+  el_max: 45.015
+figures:
+- static_timeline_2026-08-13_15.27.17__test_obsmount_ntpclient_auto_publication.png
+pointing:
+  status:
+  items: []
+300mK:
+  status:
+  items:
+  - 'Mean: 0.3235 K'
+  - 'Min: 0.3235 K'
+  - 'Max: 0.3235 K'
+  - 'Peak-to-peak: 0.0 mK'
+1K:
+  status: 1K stage above 1.2 K (max 2.2066 K)
+  items:
+  - 'Mean: 2.2021 K'
+  - 'Min: 2.2016 K'
+  - 'Max: 2.2066 K'
+  - 'Peak-to-peak: 5.1 mK'
+hwp:
+  status:
+  items: []
+dome:
+  status: Closed
+  items: []

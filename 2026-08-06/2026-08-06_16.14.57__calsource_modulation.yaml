@@ -1,0 +1,41 @@
+schema_version: 1
+review:
+  generated_by: auto-cc
+  category:
+  quality:
+  tags: []
+  warnings:
+  comments:
+summary:
+  start: '2026-08-06T16:14:56'
+  end: '2026-08-06T16:24:21'
+  duration_s: 564.8230035305023
+  az_min: 25.0
+  az_max: 25.0
+  el_min: 60.035000000000004
+  el_max: 60.035000000000004
+figures:
+- static_timeline_2026-08-06_16.14.57__calsource_modulation_auto_publication.png
+pointing:
+  status:
+  items: []
+300mK:
+  status:
+  items:
+  - 'Mean: 0.3363 K'
+  - 'Min: 0.3363 K'
+  - 'Max: 0.3366 K'
+  - 'Peak-to-peak: 0.3 mK'
+1K:
+  status: 1K stage above 1.2 K (max 2.1906 K)
+  items:
+  - 'Mean: 2.1768 K'
+  - 'Min: 2.1597 K'
+  - 'Max: 2.1906 K'
+  - 'Peak-to-peak: 30.9 mK'
+hwp:
+  status:
+  items: []
+dome:
+  status: Closed
+  items: []

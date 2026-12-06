@@ -1,0 +1,41 @@
+schema_version: 1
+review:
+  generated_by: auto-cc
+  category:
+  quality:
+  tags: []
+  warnings:
+  comments:
+summary:
+  start: '2026-08-09T20:52:09'
+  end: '2026-08-09T21:52:40'
+  duration_s: 3631.3044669628143
+  az_min: 132.69
+  az_max: 182.71
+  el_min: 46.175000000000004
+  el_max: 46.365
+figures:
+- static_timeline_2026-08-09_20.52.10__galplane_right_centre_auto_publication.png
+pointing:
+  status:
+  items: []
+300mK:
+  status:
+  items:
+  - 'Mean: 0.3138 K'
+  - 'Min: 0.3135 K'
+  - 'Max: 0.3141 K'
+  - 'Peak-to-peak: 0.6 mK'
+1K:
+  status:
+  items:
+  - 'Mean: 1.0757 K'
+  - 'Min: 1.0749 K'
+  - 'Max: 1.0764 K'
+  - 'Peak-to-peak: 1.5 mK'
+hwp:
+  status:
+  items: []
+dome:
+  status: Open
+  items: []

@@ -1,0 +1,41 @@
+schema_version: 1
+review:
+  generated_by: auto-cc
+  category:
+  quality:
+  tags: []
+  warnings:
+  comments:
+summary:
+  start: '2026-08-10T20:50:12'
+  end: '2026-08-10T21:35:52'
+  duration_s: 2740.85161280632
+  az_min: -10.010000000000002
+  az_max: 50.01
+  el_min: 29.785000000000004
+  el_max: 70.035
+figures:
+- static_timeline_2026-08-10_20.50.13__calsource_map_170GHz_dome_closed_source_inside_auto_publication.png
+pointing:
+  status:
+  items: []
+300mK:
+  status:
+  items:
+  - 'Mean: 0.3140 K'
+  - 'Min: 0.3137 K'
+  - 'Max: 0.3143 K'
+  - 'Peak-to-peak: 0.6 mK'
+1K:
+  status:
+  items:
+  - 'Mean: 1.0792 K'
+  - 'Min: 1.0787 K'
+  - 'Max: 1.0795 K'
+  - 'Peak-to-peak: 0.8 mK'
+hwp:
+  status:
+  items: []
+dome:
+  status: Closed
+  items: []

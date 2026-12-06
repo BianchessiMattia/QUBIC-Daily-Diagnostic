@@ -1,0 +1,41 @@
+schema_version: 1
+review:
+  generated_by: auto-cc
+  category:
+  quality:
+  tags: []
+  warnings:
+  comments:
+summary:
+  start: '2026-08-04T04:08:00'
+  end: '2026-08-04T05:07:29'
+  duration_s: 3569.239490509033
+  az_min: 186.19
+  az_max: 236.21
+  el_min: 31.715000000000003
+  el_max: 31.755000000000003
+figures:
+- static_timeline_2026-08-04_04.08.02__right-center_el31.7_auto_publication.png
+pointing:
+  status:
+  items: []
+300mK:
+  status: 300 mK stage above 0.34 K (max 0.3546 K)
+  items:
+  - 'Mean: 0.3423 K'
+  - 'Min: 0.3374 K'
+  - 'Max: 0.3546 K'
+  - 'Peak-to-peak: 17.2 mK'
+1K:
+  status: 1K stage above 1.2 K (max 2.3492 K)
+  items:
+  - 'Mean: 2.2601 K'
+  - 'Min: 2.1673 K'
+  - 'Max: 2.3492 K'
+  - 'Peak-to-peak: 181.9 mK'
+hwp:
+  status:
+  items: []
+dome:
+  status: Open
+  items: []
