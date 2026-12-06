@@ -1,0 +1,41 @@
+schema_version: 1
+review:
+  generated_by: auto-cc
+  category:
+  quality:
+  tags: []
+  warnings:
+  comments:
+summary:
+  start: '2026-03-17T08:46:27'
+  end: '2026-03-17T09:33:06'
+  duration_s: 2799.4852681159973
+  az_min: 145.0
+  az_max: 205.51
+  el_min: 50.005
+  el_max: 50.065000000000005
+figures:
+- static_timeline_2026-03-17_08.46.29__constant_elevation_scan_50.0_auto_publication.png
+pointing:
+  status:
+  items: []
+300mK:
+  status:
+  items:
+  - 'Mean: 0.3177 K'
+  - 'Min: 0.3176 K'
+  - 'Max: 0.3178 K'
+  - 'Peak-to-peak: 0.2 mK'
+1K:
+  status:
+  items:
+  - 'Mean: 1.0660 K'
+  - 'Min: 1.0654 K'
+  - 'Max: 1.0668 K'
+  - 'Peak-to-peak: 1.5 mK'
+hwp:
+  status:
+  items: []
+dome:
+  status:
+  items: []

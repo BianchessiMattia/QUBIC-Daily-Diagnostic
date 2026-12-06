@@ -1,0 +1,41 @@
+schema_version: 1
+review:
+  generated_by: auto-cc
+  category:
+  quality:
+  tags: []
+  warnings:
+  comments:
+summary:
+  start: '2026-03-30T09:51:01'
+  end: '2026-03-30T09:58:24'
+  duration_s: 443.61056089401245
+  az_min: 180.5
+  az_max: 180.5
+  el_min: 43.635000000000005
+  el_max: 43.635000000000005
+figures:
+- static_timeline_2026-03-30_09.51.03__test_obsmount_fast_dumping_dome_closed_auto_publication.png
+pointing:
+  status:
+  items: []
+300mK:
+  status:
+  items:
+  - 'Mean: 0.3159 K'
+  - 'Min: 0.3158 K'
+  - 'Max: 0.3160 K'
+  - 'Peak-to-peak: 0.1 mK'
+1K:
+  status:
+  items:
+  - 'Mean: 1.0761 K'
+  - 'Min: 1.0760 K'
+  - 'Max: 1.0762 K'
+  - 'Peak-to-peak: 0.2 mK'
+hwp:
+  status:
+  items: []
+dome:
+  status:
+  items: []

@@ -1,0 +1,41 @@
+schema_version: 1
+review:
+  generated_by: auto-cc
+  category:
+  quality:
+  tags: []
+  warnings:
+  comments:
+summary:
+  start: '2026-04-24T14:48:19'
+  end: '2026-04-24T15:12:10'
+  duration_s: 1430.7904253005981
+  az_min: 169.99
+  az_max: 190.0
+  el_min: 50.005
+  el_max: 50.045
+figures:
+- static_timeline_2026-04-24_14.48.21__test_scan_with_hwp_rotation_auto_publication.png
+pointing:
+  status:
+  items: []
+300mK:
+  status:
+  items:
+  - 'Mean: 0.3172 K'
+  - 'Min: 0.3171 K'
+  - 'Max: 0.3172 K'
+  - 'Peak-to-peak: 0.1 mK'
+1K:
+  status:
+  items:
+  - 'Mean: 1.1224 K'
+  - 'Min: 1.0998 K'
+  - 'Max: 1.1533 K'
+  - 'Peak-to-peak: 53.5 mK'
+hwp:
+  status:
+  items: []
+dome:
+  status:
+  items: []

@@ -1,0 +1,41 @@
+schema_version: 1
+review:
+  generated_by: auto-cc
+  category:
+  quality:
+  tags: []
+  warnings:
+  comments:
+summary:
+  start: '2026-03-31T13:02:01'
+  end: '2026-03-31T13:03:58'
+  duration_s: 117.18894791603088
+  az_min: 180.0
+  az_max: 180.0
+  el_min: 50.045
+  el_max: 50.055
+figures:
+- static_timeline_2026-03-31_13.02.03__PTs off L29-32 1V_auto_publication.png
+pointing:
+  status:
+  items: []
+300mK:
+  status: 300 mK stage above 0.34 K (max 0.3515 K)
+  items:
+  - 'Mean: 0.3478 K'
+  - 'Min: 0.3458 K'
+  - 'Max: 0.3515 K'
+  - 'Peak-to-peak: 5.6 mK'
+1K:
+  status:
+  items:
+  - 'Mean: 1.0838 K'
+  - 'Min: 1.0806 K'
+  - 'Max: 1.0871 K'
+  - 'Peak-to-peak: 6.4 mK'
+hwp:
+  status:
+  items: []
+dome:
+  status:
+  items: []

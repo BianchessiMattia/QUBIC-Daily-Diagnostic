@@ -1,0 +1,41 @@
+schema_version: 1
+review:
+  generated_by: auto-cc
+  category:
+  quality:
+  tags: []
+  warnings:
+  comments:
+summary:
+  start: '2026-03-17T14:12:55'
+  end: '2026-03-17T14:28:58'
+  duration_s: 962.9338912963867
+  az_min: 202.99
+  az_max: 250.01
+  el_min: 30.025000000000002
+  el_max: 50.315000000000005
+figures:
+- static_timeline_2026-03-17_14.12.57__sofia-first-scan_auto_publication.png
+pointing:
+  status:
+  items: []
+300mK:
+  status:
+  items:
+  - 'Mean: 0.3124 K'
+  - 'Min: 0.3123 K'
+  - 'Max: 0.3126 K'
+  - 'Peak-to-peak: 0.3 mK'
+1K:
+  status:
+  items:
+  - 'Mean: 1.0678 K'
+  - 'Min: 1.0677 K'
+  - 'Max: 1.0679 K'
+  - 'Peak-to-peak: 0.1 mK'
+hwp:
+  status:
+  items: []
+dome:
+  status:
+  items: []

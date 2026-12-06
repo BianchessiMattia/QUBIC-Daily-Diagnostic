@@ -1,0 +1,41 @@
+schema_version: 1
+review:
+  generated_by: auto-cc
+  category:
+  quality:
+  tags: []
+  warnings:
+  comments:
+summary:
+  start: '2026-03-31T12:59:07'
+  end: '2026-03-31T13:00:58'
+  duration_s: 111.69376039505005
+  az_min: 180.0
+  az_max: 180.0
+  el_min: 50.035000000000004
+  el_max: 50.055
+figures:
+- static_timeline_2026-03-31_12.59.09__PTs off L29-32 1.5V_auto_publication.png
+pointing:
+  status:
+  items: []
+300mK:
+  status:
+  items:
+  - 'Mean: 0.3250 K'
+  - 'Min: 0.3222 K'
+  - 'Max: 0.3271 K'
+  - 'Peak-to-peak: 4.9 mK'
+1K:
+  status:
+  items:
+  - 'Mean: 1.0756 K'
+  - 'Min: 1.0740 K'
+  - 'Max: 1.0763 K'
+  - 'Peak-to-peak: 2.4 mK'
+hwp:
+  status:
+  items: []
+dome:
+  status:
+  items: []

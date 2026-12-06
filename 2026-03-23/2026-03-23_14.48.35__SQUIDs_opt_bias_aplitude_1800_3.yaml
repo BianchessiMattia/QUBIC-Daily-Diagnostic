@@ -1,0 +1,41 @@
+schema_version: 1
+review:
+  generated_by: auto-cc
+  category:
+  quality:
+  tags: []
+  warnings:
+  comments:
+summary:
+  start: '2026-03-23T14:48:33'
+  end: '2026-03-23T14:48:43'
+  duration_s: 10.09554123878479
+  az_min: 180.0
+  az_max: 180.0
+  el_min: 50.025000000000006
+  el_max: 50.035000000000004
+figures:
+- static_timeline_2026-03-23_14.48.35__SQUIDs_opt_bias_aplitude_1800_3_auto_publication.png
+pointing:
+  status:
+  items: []
+300mK:
+  status: 300 mK stage above 0.34 K (max 0.4103 K)
+  items:
+  - 'Mean: 0.4103 K'
+  - 'Min: 0.4103 K'
+  - 'Max: 0.4103 K'
+  - 'Peak-to-peak: 0.0 mK'
+1K:
+  status:
+  items:
+  - 'Mean: 1.0749 K'
+  - 'Min: 1.0749 K'
+  - 'Max: 1.0749 K'
+  - 'Peak-to-peak: 0.0 mK'
+hwp:
+  status:
+  items: []
+dome:
+  status:
+  items: []

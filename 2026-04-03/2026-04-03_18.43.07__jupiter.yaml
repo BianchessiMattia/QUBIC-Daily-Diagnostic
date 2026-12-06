@@ -1,0 +1,41 @@
+schema_version: 1
+review:
+  generated_by: auto-cc
+  category:
+  quality:
+  tags: []
+  warnings:
+  comments:
+summary:
+  start: '2026-04-03T18:43:04'
+  end: '2026-04-03T19:44:13'
+  duration_s: 3668.598611831665
+  az_min: 24.0
+  az_max: 75.01
+  el_min: 30.025000000000002
+  el_max: 30.055000000000003
+figures:
+- static_timeline_2026-04-03_18.43.07__jupiter_auto_publication.png
+pointing:
+  status:
+  items: []
+300mK:
+  status:
+  items:
+  - 'Mean: 0.3141 K'
+  - 'Min: 0.3136 K'
+  - 'Max: 0.3144 K'
+  - 'Peak-to-peak: 0.8 mK'
+1K:
+  status:
+  items:
+  - 'Mean: 1.0887 K'
+  - 'Min: 1.0883 K'
+  - 'Max: 1.0892 K'
+  - 'Peak-to-peak: 0.9 mK'
+hwp:
+  status:
+  items: []
+dome:
+  status:
+  items: []

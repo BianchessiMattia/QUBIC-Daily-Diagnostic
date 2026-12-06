@@ -1,0 +1,41 @@
+schema_version: 1
+review:
+  generated_by: auto-cc
+  category:
+  quality:
+  tags: []
+  warnings:
+  comments:
+summary:
+  start: '2026-03-18T18:26:34'
+  end: '2026-03-18T18:29:40'
+  duration_s: 185.94838690757751
+  az_min: 180.0
+  az_max: 180.0
+  el_min: 29.765
+  el_max: 70.235
+figures:
+- static_timeline_2026-03-18_18.26.37__SkyDip_Vbias__2.60V_auto_publication.png
+pointing:
+  status:
+  items: []
+300mK:
+  status:
+  items:
+  - 'Mean: 0.3200 K'
+  - 'Min: 0.3199 K'
+  - 'Max: 0.3201 K'
+  - 'Peak-to-peak: 0.2 mK'
+1K:
+  status:
+  items:
+  - 'Mean: 1.0890 K'
+  - 'Min: 1.0889 K'
+  - 'Max: 1.0891 K'
+  - 'Peak-to-peak: 0.2 mK'
+hwp:
+  status:
+  items: []
+dome:
+  status:
+  items: []

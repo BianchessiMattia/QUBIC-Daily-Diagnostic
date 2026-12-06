@@ -1,0 +1,41 @@
+schema_version: 1
+review:
+  generated_by: auto-cc
+  category:
+  quality:
+  tags: []
+  warnings:
+  comments:
+summary:
+  start: '2026-02-11T16:26:41'
+  end: '2026-02-11T16:27:12'
+  duration_s: 31.037566423416138
+  az_min: 999.99
+  az_max: 999.99
+  el_min: 167.675
+  el_max: 167.675
+figures:
+- static_timeline_2026-02-11_16.26.42__DAC_offset_measurement_auto_publication.png
+pointing:
+  status:
+  items: []
+300mK:
+  status:
+  items:
+  - 'Mean: 0.3189 K'
+  - 'Min: 0.3189 K'
+  - 'Max: 0.3189 K'
+  - 'Peak-to-peak: 0.0 mK'
+1K:
+  status:
+  items:
+  - 'Mean: 1.0924 K'
+  - 'Min: 1.0924 K'
+  - 'Max: 1.0924 K'
+  - 'Peak-to-peak: 0.0 mK'
+hwp:
+  status:
+  items: []
+dome:
+  status:
+  items: []

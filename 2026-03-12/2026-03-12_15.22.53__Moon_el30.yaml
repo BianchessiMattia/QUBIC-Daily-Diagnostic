@@ -1,0 +1,41 @@
+schema_version: 1
+review:
+  generated_by: auto-cc
+  category:
+  quality:
+  tags: []
+  warnings:
+  comments:
+summary:
+  start: '2026-03-12T15:22:50'
+  end: '2026-03-12T15:53:35'
+  duration_s: 1844.1600930690765
+  az_min: 229.99
+  az_max: 280.01
+  el_min: 29.765
+  el_max: 42.285000000000004
+figures:
+- static_timeline_2026-03-12_15.22.53__Moon_el30_auto_publication.png
+pointing:
+  status:
+  items: []
+300mK:
+  status:
+  items:
+  - 'Mean: 0.3102 K'
+  - 'Min: 0.3096 K'
+  - 'Max: 0.3105 K'
+  - 'Peak-to-peak: 0.9 mK'
+1K:
+  status:
+  items:
+  - 'Mean: 1.0813 K'
+  - 'Min: 1.0804 K'
+  - 'Max: 1.0822 K'
+  - 'Peak-to-peak: 1.8 mK'
+hwp:
+  status:
+  items: []
+dome:
+  status:
+  items: []

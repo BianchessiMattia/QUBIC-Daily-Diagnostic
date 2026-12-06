@@ -1,0 +1,41 @@
+schema_version: 1
+review:
+  generated_by: auto-cc
+  category:
+  quality:
+  tags: []
+  warnings:
+  comments:
+summary:
+  start: '2026-04-04T08:39:58'
+  end: '2026-04-04T09:22:46'
+  duration_s: 2567.1870968341827
+  az_min: 171.89
+  az_max: 211.91
+  el_min: 51.015
+  el_max: 51.055
+figures:
+- static_timeline_2026-04-04_08.40.00__galactic_plane_right_el50.0_52.0_auto_publication.png
+pointing:
+  status:
+  items: []
+300mK:
+  status:
+  items:
+  - 'Mean: 0.3141 K'
+  - 'Min: 0.3140 K'
+  - 'Max: 0.3141 K'
+  - 'Peak-to-peak: 0.1 mK'
+1K:
+  status:
+  items:
+  - 'Mean: 1.0748 K'
+  - 'Min: 1.0747 K'
+  - 'Max: 1.0748 K'
+  - 'Peak-to-peak: 0.1 mK'
+hwp:
+  status:
+  items: []
+dome:
+  status:
+  items: []

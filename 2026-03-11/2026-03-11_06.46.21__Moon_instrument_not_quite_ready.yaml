@@ -1,0 +1,41 @@
+schema_version: 1
+review:
+  generated_by: auto-cc
+  category:
+  quality:
+  tags: []
+  warnings:
+  comments:
+summary:
+  start: '2026-03-11T06:46:19'
+  end: '2026-03-11T07:00:58'
+  duration_s: 878.6911034584045
+  az_min: 81.99
+  az_max: 132.0
+  el_min: 40.035000000000004
+  el_max: 40.045
+figures:
+- static_timeline_2026-03-11_06.46.21__Moon_instrument_not_quite_ready_auto_publication.png
+pointing:
+  status:
+  items: []
+300mK:
+  status:
+  items:
+  - 'Mean: 0.3200 K'
+  - 'Min: 0.3200 K'
+  - 'Max: 0.3200 K'
+  - 'Peak-to-peak: 0.0 mK'
+1K:
+  status: 1K stage above 1.2 K (max 2.2729 K)
+  items:
+  - 'Mean: 2.2428 K'
+  - 'Min: 2.1513 K'
+  - 'Max: 2.2729 K'
+  - 'Peak-to-peak: 121.6 mK'
+hwp:
+  status:
+  items: []
+dome:
+  status:
+  items: []

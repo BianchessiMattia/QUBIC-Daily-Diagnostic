@@ -1,0 +1,41 @@
+schema_version: 1
+review:
+  generated_by: auto-cc
+  category:
+  quality:
+  tags: []
+  warnings:
+  comments:
+summary:
+  start: '2026-04-15T14:15:33'
+  end: '2026-04-15T14:35:50'
+  duration_s: 1217.8322582244873
+  az_min: 169.99
+  az_max: 180.01
+  el_min: 60.015
+  el_max: 60.115
+figures:
+- static_timeline_2026-04-15_14.15.35__forebaffle-covered_dome-closed_small-range-azimuth-scan_auto_publication.png
+pointing:
+  status:
+  items: []
+300mK:
+  status:
+  items:
+  - 'Mean: 0.3180 K'
+  - 'Min: 0.3179 K'
+  - 'Max: 0.3181 K'
+  - 'Peak-to-peak: 0.1 mK'
+1K:
+  status: 1K stage above 1.2 K (max 1.2185 K)
+  items:
+  - 'Mean: 1.1462 K'
+  - 'Min: 1.0673 K'
+  - 'Max: 1.2185 K'
+  - 'Peak-to-peak: 151.2 mK'
+hwp:
+  status:
+  items: []
+dome:
+  status:
+  items: []
