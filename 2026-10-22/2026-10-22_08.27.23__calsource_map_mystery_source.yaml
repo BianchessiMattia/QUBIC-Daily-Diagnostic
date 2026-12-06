@@ -1,0 +1,41 @@
+schema_version: 1
+review:
+  generated_by: auto-cc
+  category:
+  quality:
+  tags: []
+  warnings:
+  comments:
+summary:
+  start: '2026-10-22T08:27:21'
+  end: '2026-10-22T09:50:56'
+  duration_s: 5015.1461679935455
+  az_min: -20.01
+  az_max: 180.0
+  el_min: 29.755000000000003
+  el_max: 65.075
+figures:
+- static_timeline_2026-10-22_08.27.23__calsource_map_mystery_source_auto_publication.png
+pointing:
+  status:
+  items: []
+300mK:
+  status:
+  items:
+  - 'Mean: 0.3157 K'
+  - 'Min: 0.3133 K'
+  - 'Max: 0.3323 K'
+  - 'Peak-to-peak: 19.0 mK'
+1K:
+  status: 1K stage above 1.2 K (max 1.7315 K)
+  items:
+  - 'Mean: 1.2053 K'
+  - 'Min: 1.0871 K'
+  - 'Max: 1.7315 K'
+  - 'Peak-to-peak: 644.4 mK'
+hwp:
+  status:
+  items: []
+dome:
+  status: Open
+  items: []

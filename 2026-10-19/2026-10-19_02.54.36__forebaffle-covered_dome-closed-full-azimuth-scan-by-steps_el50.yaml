@@ -1,0 +1,41 @@
+schema_version: 1
+review:
+  generated_by: auto-cc
+  category:
+  quality:
+  tags: []
+  warnings:
+  comments:
+summary:
+  start: '2026-10-19T02:54:34'
+  end: '2026-10-19T04:19:02'
+  duration_s: 5068.158227920532
+  az_min: -20.01
+  az_max: 380.01
+  el_min: 39.805
+  el_max: 50.035000000000004
+figures:
+- static_timeline_2026-10-19_02.54.36__forebaffle-covered_dome-closed-full-azimuth-scan-by-steps_el50_auto_publication.png
+pointing:
+  status:
+  items: []
+300mK:
+  status:
+  items:
+  - 'Mean: 0.3143 K'
+  - 'Min: 0.3141 K'
+  - 'Max: 0.3143 K'
+  - 'Peak-to-peak: 0.2 mK'
+1K:
+  status:
+  items:
+  - 'Mean: 1.0931 K'
+  - 'Min: 1.0928 K'
+  - 'Max: 1.0931 K'
+  - 'Peak-to-peak: 0.3 mK'
+hwp:
+  status:
+  items: []
+dome:
+  status: Closed
+  items: []

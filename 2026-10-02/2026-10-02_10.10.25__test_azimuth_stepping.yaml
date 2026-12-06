@@ -1,0 +1,41 @@
+schema_version: 1
+review:
+  generated_by: auto-cc
+  category:
+  quality:
+  tags: []
+  warnings:
+  comments:
+summary:
+  start: '2026-10-02T10:10:23'
+  end: '2026-10-02T10:14:09'
+  duration_s: 226.44585990905762
+  az_min: 169.99
+  az_max: 190.01
+  el_min: 50.025000000000006
+  el_max: 50.025000000000006
+figures:
+- static_timeline_2026-10-02_10.10.25__test_azimuth_stepping_auto_publication.png
+pointing:
+  status:
+  items: []
+300mK:
+  status: 300 mK stage above 0.34 K (max 0.3735 K)
+  items:
+  - 'Mean: 0.3708 K'
+  - 'Min: 0.3697 K'
+  - 'Max: 0.3735 K'
+  - 'Peak-to-peak: 3.8 mK'
+1K:
+  status: 1K stage above 1.2 K (max 3.3794 K)
+  items:
+  - 'Mean: 3.3730 K'
+  - 'Min: 3.3552 K'
+  - 'Max: 3.3794 K'
+  - 'Peak-to-peak: 24.2 mK'
+hwp:
+  status:
+  items: []
+dome:
+  status:
+  items: []

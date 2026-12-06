@@ -1,0 +1,41 @@
+schema_version: 1
+review:
+  generated_by: auto-cc
+  category:
+  quality:
+  tags: []
+  warnings:
+  comments:
+summary:
+  start: '2026-09-25T15:12:25'
+  end: '2026-09-25T15:32:14'
+  duration_s: 1189.1740703582764
+  az_min: 124.0
+  az_max: 244.0
+  el_min: 29.755000000000003
+  el_max: 70.235
+figures:
+- static_timeline_2026-09-25_15.12.26__SkyDip_auto_publication.png
+pointing:
+  status:
+  items: []
+300mK:
+  status:
+  items:
+  - 'Mean: 0.3151 K'
+  - 'Min: 0.3147 K'
+  - 'Max: 0.3153 K'
+  - 'Peak-to-peak: 0.6 mK'
+1K:
+  status:
+  items:
+  - 'Mean: 1.0884 K'
+  - 'Min: 1.0874 K'
+  - 'Max: 1.0902 K'
+  - 'Peak-to-peak: 2.8 mK'
+hwp:
+  status:
+  items: []
+dome:
+  status: Open
+  items: []

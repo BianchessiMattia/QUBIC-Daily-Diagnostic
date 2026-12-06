@@ -1,0 +1,41 @@
+schema_version: 1
+review:
+  generated_by: auto-cc
+  category:
+  quality:
+  tags: []
+  warnings:
+  comments:
+summary:
+  start: '2026-10-30T16:58:41'
+  end: '2026-10-30T17:16:08'
+  duration_s: 1046.584137916565
+  az_min: 180.0
+  az_max: 180.0
+  el_min: 29.745
+  el_max: 70.255
+figures:
+- static_timeline_2026-10-30_16.58.43__elevation_scans_fixed_azimuth_auto_publication.png
+pointing:
+  status:
+  items: []
+300mK:
+  status:
+  items:
+  - 'Mean: 0.3181 K'
+  - 'Min: 0.3139 K'
+  - 'Max: 0.3306 K'
+  - 'Peak-to-peak: 16.7 mK'
+1K:
+  status:
+  items:
+  - 'Mean: 1.0871 K'
+  - 'Min: 1.0865 K'
+  - 'Max: 1.0878 K'
+  - 'Peak-to-peak: 1.3 mK'
+hwp:
+  status:
+  items: []
+dome:
+  status: Open
+  items: []

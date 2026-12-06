@@ -1,0 +1,41 @@
+schema_version: 1
+review:
+  generated_by: auto-cc
+  category:
+  quality:
+  tags: []
+  warnings:
+  comments:
+summary:
+  start: '2026-09-13T01:30:20'
+  end: '2026-09-13T02:30:30'
+  duration_s: 3610.6330437660217
+  az_min: 184.3
+  az_max: 236.21
+  el_min: 31.585
+  el_max: 31.745
+figures:
+- static_timeline_2026-09-13_01.30.21__right-center_el31.7_auto_publication.png
+pointing:
+  status:
+  items: []
+300mK:
+  status:
+  items:
+  - 'Mean: 0.3123 K'
+  - 'Min: 0.3122 K'
+  - 'Max: 0.3128 K'
+  - 'Peak-to-peak: 0.6 mK'
+1K:
+  status:
+  items:
+  - 'Mean: 1.0754 K'
+  - 'Min: 1.0751 K'
+  - 'Max: 1.0756 K'
+  - 'Peak-to-peak: 0.5 mK'
+hwp:
+  status:
+  items: []
+dome:
+  status: Closed
+  items: []

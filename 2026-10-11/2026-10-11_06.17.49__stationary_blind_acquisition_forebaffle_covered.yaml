@@ -1,0 +1,41 @@
+schema_version: 1
+review:
+  generated_by: auto-cc
+  category:
+  quality:
+  tags: []
+  warnings:
+  comments:
+summary:
+  start: '2026-10-11T06:17:47'
+  end: '2026-10-11T08:17:48'
+  duration_s: 7201.366467952728
+  az_min: 207.97
+  az_max: 207.98
+  el_min: 50.035000000000004
+  el_max: 50.035000000000004
+figures:
+- static_timeline_2026-10-11_06.17.49__stationary_blind_acquisition_forebaffle_covered_auto_publication.png
+pointing:
+  status:
+  items: []
+300mK:
+  status:
+  items:
+  - 'Mean: 0.3152 K'
+  - 'Min: 0.3147 K'
+  - 'Max: 0.3171 K'
+  - 'Peak-to-peak: 2.4 mK'
+1K:
+  status: 1K stage above 1.2 K (max 1.3248 K)
+  items:
+  - 'Mean: 1.1235 K'
+  - 'Min: 1.0959 K'
+  - 'Max: 1.3248 K'
+  - 'Peak-to-peak: 228.9 mK'
+hwp:
+  status:
+  items: []
+dome:
+  status: Closed
+  items: []
