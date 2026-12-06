@@ -1,0 +1,41 @@
+schema_version: 1
+review:
+  generated_by: auto-cc
+  category:
+  quality:
+  tags: []
+  warnings:
+  comments:
+summary:
+  start: '2026-07-24T13:18:12'
+  end: '2026-07-24T13:21:13'
+  duration_s: 181.74505853652954
+  az_min: 180.0
+  az_max: 180.0
+  el_min: 49.995000000000005
+  el_max: 50.065000000000005
+figures:
+- static_timeline_2026-07-24_13.18.13__time_constant_with_carbon_fibre_PID-I190_auto_publication.png
+pointing:
+  status:
+  items: []
+300mK:
+  status: 300 mK stage above 0.34 K (max 2.9891 K)
+  items:
+  - 'Mean: 2.9209 K'
+  - 'Min: 2.8046 K'
+  - 'Max: 2.9891 K'
+  - 'Peak-to-peak: 184.5 mK'
+1K:
+  status:
+  items:
+  - 'Mean: 1.1008 K'
+  - 'Min: 1.0993 K'
+  - 'Max: 1.1014 K'
+  - 'Peak-to-peak: 2.1 mK'
+hwp:
+  status:
+  items: []
+dome:
+  status: Open
+  items: []

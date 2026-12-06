@@ -1,0 +1,41 @@
+schema_version: 1
+review:
+  generated_by: auto-cc
+  category:
+  quality:
+  tags: []
+  warnings:
+  comments:
+summary:
+  start: '2026-07-22T17:09:14'
+  end: '2026-07-22T18:05:49'
+  duration_s: 3395.341328859329
+  az_min: 149.99
+  az_max: 205.01
+  el_min: 29.775000000000002
+  el_max: 50.285000000000004
+figures:
+- static_timeline_2026-07-22_17.09.15__test_plc_clock_auto_publication.png
+pointing:
+  status:
+  items: []
+300mK:
+  status: 300 mK stage above 0.34 K (max 0.3530 K)
+  items:
+  - 'Mean: 0.3435 K'
+  - 'Min: 0.3371 K'
+  - 'Max: 0.3530 K'
+  - 'Peak-to-peak: 15.9 mK'
+1K:
+  status: 1K stage above 1.2 K (max 2.2695 K)
+  items:
+  - 'Mean: 2.2033 K'
+  - 'Min: 2.0385 K'
+  - 'Max: 2.2695 K'
+  - 'Peak-to-peak: 231.0 mK'
+hwp:
+  status:
+  items: []
+dome:
+  status: Closed
+  items: []

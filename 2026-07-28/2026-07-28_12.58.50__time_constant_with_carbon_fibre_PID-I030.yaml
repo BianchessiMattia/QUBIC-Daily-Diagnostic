@@ -1,0 +1,41 @@
+schema_version: 1
+review:
+  generated_by: auto-cc
+  category:
+  quality:
+  tags: []
+  warnings:
+  comments:
+summary:
+  start: '2026-07-28T12:58:49'
+  end: '2026-07-28T13:01:51'
+  duration_s: 181.85031843185425
+  az_min: 180.0
+  az_max: 180.0
+  el_min: 50.025000000000006
+  el_max: 50.045
+figures:
+- static_timeline_2026-07-28_12.58.50__time_constant_with_carbon_fibre_PID-I030_auto_publication.png
+pointing:
+  status:
+  items: []
+300mK:
+  status:
+  items:
+  - 'Mean: 0.3135 K'
+  - 'Min: 0.3132 K'
+  - 'Max: 0.3141 K'
+  - 'Peak-to-peak: 1.0 mK'
+1K:
+  status:
+  items:
+  - 'Mean: 1.0858 K'
+  - 'Min: 1.0849 K'
+  - 'Max: 1.0865 K'
+  - 'Peak-to-peak: 1.6 mK'
+hwp:
+  status:
+  items: []
+dome:
+  status: Open
+  items: []

@@ -1,0 +1,41 @@
+schema_version: 1
+review:
+  generated_by: auto-cc
+  category:
+  quality:
+  tags: []
+  warnings:
+  comments:
+summary:
+  start: '2026-07-18T22:59:03'
+  end: '2026-07-18T23:12:32'
+  duration_s: 809.0752825737
+  az_min: -20.01
+  az_max: 380.01
+  el_min: 40.025000000000006
+  el_max: 40.085
+figures:
+- static_timeline_2026-07-18_22.59.05__blind_scans_el40_auto_publication.png
+pointing:
+  status:
+  items: []
+300mK:
+  status:
+  items:
+  - 'Mean: 0.3132 K'
+  - 'Min: 0.3130 K'
+  - 'Max: 0.3133 K'
+  - 'Peak-to-peak: 0.4 mK'
+1K:
+  status:
+  items:
+  - 'Mean: 1.0751 K'
+  - 'Min: 1.0751 K'
+  - 'Max: 1.0752 K'
+  - 'Peak-to-peak: 0.1 mK'
+hwp:
+  status:
+  items: []
+dome:
+  status: Closed
+  items: []

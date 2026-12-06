@@ -1,0 +1,41 @@
+schema_version: 1
+review:
+  generated_by: auto-cc
+  category:
+  quality:
+  tags: []
+  warnings:
+  comments:
+summary:
+  start: '2026-07-27T00:46:40'
+  end: '2026-07-27T01:01:58'
+  duration_s: 917.8709676265717
+  az_min: 78.99
+  az_max: 129.01
+  el_min: 56.025000000000006
+  el_max: 56.055
+figures:
+- static_timeline_2026-07-27_00.46.42__moon_scans_auto_publication.png
+pointing:
+  status:
+  items: []
+300mK:
+  status:
+  items:
+  - 'Mean: 0.3128 K'
+  - 'Min: 0.3128 K'
+  - 'Max: 0.3130 K'
+  - 'Peak-to-peak: 0.2 mK'
+1K:
+  status:
+  items:
+  - 'Mean: 1.0704 K'
+  - 'Min: 1.0701 K'
+  - 'Max: 1.0707 K'
+  - 'Peak-to-peak: 0.6 mK'
+hwp:
+  status:
+  items: []
+dome:
+  status: Open
+  items: []

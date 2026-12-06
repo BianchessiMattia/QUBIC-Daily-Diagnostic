@@ -1,0 +1,41 @@
+schema_version: 1
+review:
+  generated_by: auto-cc
+  category:
+  quality:
+  tags: []
+  warnings:
+  comments:
+summary:
+  start: '2026-07-17T11:18:09'
+  end: '2026-07-17T14:32:12'
+  duration_s: 11642.827984333038
+  az_min: 180.0
+  az_max: 180.0
+  el_min: 50.025000000000006
+  el_max: 50.055
+figures:
+- static_timeline_2026-07-17_11.18.11__hwp_test_fixed_pointing_forebaffle_covered_auto_publication.png
+pointing:
+  status:
+  items: []
+300mK:
+  status: 300 mK stage above 0.34 K (max 0.4403 K)
+  items:
+  - 'Mean: 0.3147 K'
+  - 'Min: 0.3135 K'
+  - 'Max: 0.4403 K'
+  - 'Peak-to-peak: 126.8 mK'
+1K:
+  status: 1K stage above 1.2 K (max 1.5264 K)
+  items:
+  - 'Mean: 1.1399 K'
+  - 'Min: 1.0742 K'
+  - 'Max: 1.5264 K'
+  - 'Peak-to-peak: 452.2 mK'
+hwp:
+  status:
+  items: []
+dome:
+  status: Closed
+  items: []
