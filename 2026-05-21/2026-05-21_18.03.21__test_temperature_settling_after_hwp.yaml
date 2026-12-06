@@ -1,0 +1,41 @@
+schema_version: 1
+review:
+  generated_by: auto-cc
+  category:
+  quality:
+  tags: []
+  warnings:
+  comments:
+summary:
+  start: '2026-05-21T18:03:17'
+  end: '2026-05-21T18:07:58'
+  duration_s: 281.0471339225769
+  az_min: 154.99
+  az_max: 205.01
+  el_min: 50.025000000000006
+  el_max: 50.035000000000004
+figures:
+- static_timeline_2026-05-21_18.03.21__test_temperature_settling_after_hwp_auto_publication.png
+pointing:
+  status:
+  items: []
+300mK:
+  status:
+  items:
+  - 'Mean: 0.3300 K'
+  - 'Min: 0.3299 K'
+  - 'Max: 0.3301 K'
+  - 'Peak-to-peak: 0.2 mK'
+1K:
+  status: 1K stage above 1.2 K (max 1.2612 K)
+  items:
+  - 'Mean: 1.2422 K'
+  - 'Min: 1.2223 K'
+  - 'Max: 1.2612 K'
+  - 'Peak-to-peak: 38.8 mK'
+hwp:
+  status:
+  items: []
+dome:
+  status:
+  items: []

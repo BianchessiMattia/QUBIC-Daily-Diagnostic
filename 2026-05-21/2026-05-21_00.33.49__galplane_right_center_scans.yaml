@@ -1,0 +1,41 @@
+schema_version: 1
+review:
+  generated_by: auto-cc
+  category:
+  quality:
+  tags: []
+  warnings:
+  comments:
+summary:
+  start: '2026-05-21T00:33:46'
+  end: '2026-05-21T00:33:49'
+  duration_s: 2.319042921066284
+  az_min: 139.8
+  az_max: 139.8
+  el_min: 49.015
+  el_max: 49.015
+figures:
+- static_timeline_2026-05-21_00.33.49__galplane_right_center_scans_auto_publication.png
+pointing:
+  status:
+  items: []
+300mK:
+  status:
+  items:
+  - 'Mean: 0.3213 K'
+  - 'Min: 0.3213 K'
+  - 'Max: 0.3213 K'
+  - 'Peak-to-peak: 0.0 mK'
+1K:
+  status: 1K stage above 1.2 K (max 1.3172 K)
+  items:
+  - 'Mean: 1.3172 K'
+  - 'Min: 1.3172 K'
+  - 'Max: 1.3172 K'
+  - 'Peak-to-peak: 0.0 mK'
+hwp:
+  status:
+  items: []
+dome:
+  status:
+  items: []
