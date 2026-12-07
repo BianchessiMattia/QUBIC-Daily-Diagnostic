@@ -1,0 +1,41 @@
+schema_version: 1
+review:
+  generated_by: auto-cc
+  category:
+  quality:
+  tags: []
+  warnings:
+  comments:
+summary:
+  start: '2026-12-01T09:02:27'
+  end: '2026-12-01T10:29:44'
+  duration_s: 5236.935031890869
+  az_min: -20.17
+  az_max: 40.0
+  el_min: 30.025000000000002
+  el_max: 69.965
+figures:
+- static_timeline_2026-12-01_09.02.30__calsource_map_tower_emission_map_velocity4_auto_publication.png
+pointing:
+  status:
+  items: []
+300mK:
+  status:
+  items:
+  - 'Mean: 0.3131 K'
+  - 'Min: 0.3128 K'
+  - 'Max: 0.3133 K'
+  - 'Peak-to-peak: 0.6 mK'
+1K:
+  status:
+  items:
+  - 'Mean: 1.0697 K'
+  - 'Min: 1.0683 K'
+  - 'Max: 1.0715 K'
+  - 'Peak-to-peak: 3.3 mK'
+hwp:
+  status:
+  items: []
+dome:
+  status: Open
+  items: []
